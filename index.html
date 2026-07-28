@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.2.4.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+
+    &lt;title&gt;Glow &amp; Grace | Professional Salon Management&lt;/title&gt;
+
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+
+    &lt;link href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+
+    &lt;style&gt;
+
+        :root { --primary-grey: #374151; --light-grey: #f3f4f6; --accent-gold: #c5a059; }
+
+        body { background-color: var(--light-grey); font-family: 'Inter', sans-serif; }
+
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+
+        .staff-only { display: none; }
+
+        .step-hidden { display: none; }
+
+    &lt;/style&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+
+
+    &lt;nav class=&quot;bg-gray-900 text-white p-4 sticky top-0 z-50 shadow-xl border-b border-gray-700&quot;&gt;
+
+        &lt;div class=&quot;container mx-auto flex justify-between items-center&quot;&gt;
+
+            &lt;div class=&quot;flex items-center space-x-2&quot;&gt;
+
+                &lt;div class=&quot;bg-white p-1 rounded&quot;&gt;
+
+                    &lt;i class=&quot;fas fa-sparkles text-gray-900 text-xl&quot;&gt;&lt;/i&gt;
+
+                &lt;/div&gt;
+
+                &lt;h1 class=&quot;text-xl font-light tracking-[0.2em] uppercase&quot;&gt;Glow &lt;span class=&quot;font-bold text-gray-400&quot;&gt;&amp;&lt;/span&gt; Grace&lt;/h1&gt;
+
+            &lt;/div&gt;
+
+            
+
+            &lt;div class=&quot;hidden md:flex space-x-8 text-xs font-semibold tracking-widest uppercase&quot;&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('home')&quot; class=&quot;hover:text-gray-400&quot;&gt;Home&lt;/a&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('booking-portal')&quot; class=&quot;hover:text-gray-400&quot;&gt;Book Service&lt;/a&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('staff-login')&quot; class=&quot;bg-gray-800 px-3 py-1 rounded border border-gray-600&quot;&gt;Staff Access&lt;/a&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/nav&gt;
+
+
+
+    &lt;section id=&quot;home&quot; class=&quot;relative h-[60vh] flex items-center justify-center bg-gray-800 text-white overflow-hidden&quot;&gt;
+
+        &lt;div class=&quot;absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=1350&amp;q=80')] bg-cover bg-center&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;relative text-center px-4&quot;&gt;
+
+            &lt;h2 class=&quot;text-5xl md:text-7xl font-serif mb-4&quot;&gt;Elegance Defined.&lt;/h2&gt;
+
+            &lt;p class=&quot;text-lg tracking-widest uppercase text-gray-300 mb-8&quot;&gt;Premium Salon Management System&lt;/p&gt;
+
+            &lt;button onclick=&quot;showSection('booking-portal')&quot; class=&quot;bg-white text-gray-900 px-10 py-4 font-bold rounded-full hover:bg-gray-200 transition&quot;&gt;BOOK NOW&lt;/button&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;section id=&quot;booking-portal&quot; class=&quot;container mx-auto py-16 px-4 step-hidden&quot;&gt;
+
+        &lt;div class=&quot;max-w-5xl mx-auto grid md:grid-cols-3 gap-8&quot;&gt;
+
+            
+
+            &lt;div class=&quot;bg-white p-8 rounded-xl shadow-lg border border-gray-200&quot;&gt;
+
+                &lt;div id=&quot;auth-ui&quot;&gt;
+
+                    &lt;h3 class=&quot;text-xl font-bold text-gray-800 mb-6&quot;&gt;Client Login&lt;/h3&gt;
+
+                    &lt;div class=&quot;space-y-4&quot;&gt;
+
+                        &lt;input type=&quot;email&quot; placeholder=&quot;Email Address&quot; class=&quot;w-full p-3 bg-gray-50 border rounded outline-none text-sm&quot;&gt;
+
+                        &lt;input type=&quot;password&quot; placeholder=&quot;Password&quot; class=&quot;w-full p-3 bg-gray-50 border rounded outline-none text-sm&quot;&gt;
+
+                        &lt;button onclick=&quot;mockLogin()&quot; class=&quot;w-full bg-gray-900 text-white py-3 rounded font-bold&quot;&gt;Sign In&lt;/button&gt;
+
+                        &lt;div class=&quot;text-center py-2&quot;&gt;
+
+                            &lt;span class=&quot;text-xs text-gray-400 uppercase&quot;&gt;Or&lt;/span&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;button class=&quot;w-full border border-gray-900 text-gray-900 py-3 rounded font-bold hover:bg-gray-50&quot;&gt;Create Account&lt;/button&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+                &lt;div id=&quot;welcome-ui&quot; class=&quot;hidden&quot;&gt;
+
+                    &lt;div class=&quot;text-center&quot;&gt;
+
+                        &lt;div class=&quot;w-16 h-16 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center&quot;&gt;
+
+                            &lt;i class=&quot;fas fa-user text-gray-500&quot;&gt;&lt;/i&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;p class=&quot;text-sm text-gray-500&quot;&gt;Welcome back,&lt;/p&gt;
+
+                        &lt;h4 class=&quot;text-lg font-bold&quot;&gt;Valued Client&lt;/h4&gt;
+
+                        &lt;p class=&quot;text-xs text-blue-600 mt-2 font-bold cursor-pointer underline&quot;&gt;View Service History&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;md:col-span-2 bg-white p-8 rounded-xl shadow-lg border border-gray-200&quot;&gt;
+
+                &lt;h3 class=&quot;text-2xl font-serif mb-6 border-b pb-4&quot;&gt;New Appointment&lt;/h3&gt;
+
+                &lt;form onsubmit=&quot;handleBooking(event)&quot; class=&quot;space-y-6&quot;&gt;
+
+                    &lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+
+                        &lt;div class=&quot;col-span-2 md:col-span-1&quot;&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Service Category&lt;/label&gt;
+
+                            &lt;select id=&quot;serviceSelect&quot; class=&quot;w-full p-3 bg-gray-50 border rounded&quot; onchange=&quot;updatePrice()&quot;&gt;
+
+                                &lt;option value=&quot;0&quot;&gt;Select Service...&lt;/option&gt;
+
+                                &lt;optgroup label=&quot;Hair&quot;&gt;
+
+                                    &lt;option value=&quot;450&quot;&gt;Signature Cut &amp; Style (R450)&lt;/option&gt;
+
+                                    &lt;option value=&quot;1200&quot;&gt;Full Head Highlights (R1200)&lt;/option&gt;
+
+                                &lt;/optgroup&gt;
+
+                                &lt;optgroup label=&quot;Aesthetics&quot;&gt;
+
+                                    &lt;option value=&quot;600&quot;&gt;Glow Facial (R600)&lt;/option&gt;
+
+                                    &lt;option value=&quot;350&quot;&gt;Grace Manicure (R350)&lt;/option&gt;
+
+                                &lt;/optgroup&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;col-span-2 md:col-span-1&quot;&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Preferred Stylist&lt;/label&gt;
+
+                            &lt;select class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                                &lt;option&gt;Any Available Professional&lt;/option&gt;
+
+                                &lt;option&gt;Sarah (Senior Stylist)&lt;/option&gt;
+
+                                &lt;option&gt;Michael (Barber Expert)&lt;/option&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Date&lt;/label&gt;
+
+                            &lt;input type=&quot;date&quot; class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Preferred Time&lt;/label&gt;
+
+                            &lt;select class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                                &lt;option&gt;09:00 AM&lt;/option&gt;
+
+                                &lt;option&gt;11:30 AM&lt;/option&gt;
+
+                                &lt;option disabled&gt;02:00 PM (Reserved)&lt;/option&gt;
+
+                                &lt;option&gt;04:30 PM&lt;/option&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                    &lt;/div&gt;
+
+
+
+                    &lt;div class=&quot;bg-gray-50 p-6 rounded-lg border-2 border-dashed border-gray-200&quot;&gt;
+
+                        &lt;div class=&quot;flex justify-between items-center mb-4&quot;&gt;
+
+                            &lt;span class=&quot;font-bold&quot;&gt;Total Payable:&lt;/span&gt;
+
+                            &lt;span id=&quot;totalPrice&quot; class=&quot;text-2xl font-serif&quot;&gt;R0.00&lt;/span&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;flex space-x-4&quot;&gt;
+
+                            &lt;button type=&quot;submit&quot; class=&quot;flex-1 bg-gray-900 text-white py-4 rounded-lg font-bold shadow-lg&quot;&gt;PAY &amp; CONFIRM&lt;/button&gt;
+
+                        &lt;/div&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/form&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;section id=&quot;staff-dashboard&quot; class=&quot;container mx-auto py-12 px-4 step-hidden&quot;&gt;
+
+        &lt;div class=&quot;flex items-center space-x-4 mb-8&quot;&gt;
+
+            &lt;h2 class=&quot;text-3xl font-bold text-gray-800&quot;&gt;G&amp;G Command Center&lt;/h2&gt;
+
+            &lt;span class=&quot;bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold&quot;&gt;System Online&lt;/span&gt;
+
+        &lt;/div&gt;
+
+
+
+        &lt;div class=&quot;grid lg:grid-cols-4 gap-6&quot;&gt;
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow border-l-4 border-gray-900&quot;&gt;
+
+                &lt;p class=&quot;text-xs font-bold text-gray-400 uppercase mb-2&quot;&gt;Daily Revenue&lt;/p&gt;
+
+                &lt;h4 class=&quot;text-3xl font-serif&quot;&gt;R8,420.00&lt;/h4&gt;
+
+                &lt;p class=&quot;text-[10px] text-green-600 mt-2&quot;&gt;&lt;i class=&quot;fas fa-arrow-up&quot;&gt;&lt;/i&gt; 12% vs Yesterday&lt;/p&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow col-span-2&quot;&gt;
+
+                &lt;h4 class=&quot;font-bold text-sm border-b pb-2 mb-4&quot;&gt;INVENTORY ALERT SYSTEM&lt;/h4&gt;
+
+                &lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+
+                    &lt;div class=&quot;p-3 bg-red-50 border border-red-100 rounded&quot;&gt;
+
+                        &lt;p class=&quot;text-xs font-bold&quot;&gt;Organic Shampoo&lt;/p&gt;
+
+                        &lt;p class=&quot;text-lg text-red-600&quot;&gt;3 Left&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                    &lt;div class=&quot;p-3 bg-gray-50 border border-gray-100 rounded&quot;&gt;
+
+                        &lt;p class=&quot;text-xs font-bold&quot;&gt;Setting Spray&lt;/p&gt;
+
+                        &lt;p class=&quot;text-lg&quot;&gt;24 Left&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow&quot;&gt;
+
+                &lt;h4 class=&quot;font-bold text-sm mb-4&quot;&gt;Top Performer&lt;/h4&gt;
+
+                &lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+
+                    &lt;div class=&quot;w-10 h-10 bg-gray-800 rounded text-white flex items-center justify-center font-bold&quot;&gt;S&lt;/div&gt;
+
+                    &lt;div&gt;
+
+                        &lt;p class=&quot;text-sm font-bold&quot;&gt;Sarah Jenkins&lt;/p&gt;
+
+                        &lt;p class=&quot;text-xs text-gray-500&quot;&gt;R3,400 Generated&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;footer class=&quot;bg-gray-900 text-gray-500 py-12 mt-20 border-t border-gray-800&quot;&gt;
+
+        &lt;div class=&quot;container mx-auto px-4 text-center&quot;&gt;
+
+            &lt;h3 class=&quot;text-white font-serif text-2xl mb-4&quot;&gt;Glow &amp; Grace&lt;/h3&gt;
+
+            &lt;p class=&quot;text-sm max-w-md mx-auto mb-8&quot;&gt;Professional Salon Management System. Integrated Inventory, Payments, and Scheduling.&lt;/p&gt;
+
+            &lt;div class=&quot;flex justify-center space-x-6 mb-8 text-white&quot;&gt;
+
+                &lt;i class=&quot;fab fa-instagram cursor-pointer&quot;&gt;&lt;/i&gt;
+
+                &lt;i class=&quot;fab fa-facebook cursor-pointer&quot;&gt;&lt;/i&gt;
+
+                &lt;i class=&quot;fab fa-whatsapp cursor-pointer&quot;&gt;&lt;/i&gt;
+
+            &lt;/div&gt;
+
+            &lt;p class=&quot;text-[10px] uppercase tracking-widest&quot;&gt;© 2026 G&amp;G Salon Group | SDLC Design Compliant&lt;/p&gt;
+
+        &lt;/div&gt;
+
+    &lt;/footer&gt;
+
+
+
+    &lt;script&gt;
+
+        // NAVIGATION LOGIC
+
+        function showSection(sectionId) {
+
+            // Hide all sections
+
+            document.getElementById('home').classList.add('step-hidden');
+
+            document.getElementById('booking-portal').classList.add('step-hidden');
+
+            document.getElementById('staff-dashboard').classList.add('step-hidden');
+
+
+
+            if(sectionId === 'staff-login') {
+
+                const pin = prompt(&quot;Please enter STAFF SECURITY CODE:&quot;);
+
+                if(pin === &quot;0000&quot;) { // Security Mock
+
+                    document.getElementById('staff-dashboard').classList.remove('step-hidden');
+
+                } else {
+
+                    alert(&quot;Unauthorized Access Attempt Recorded.&quot;);
+
+                    document.getElementById('home').classList.remove('step-hidden');
+
+                }
+
+            } else {
+
+                document.getElementById(sectionId).classList.remove('step-hidden');
+
+            }
+
+        }
+
+
+
+        // BOOKING LOGIC
+
+        function updatePrice() {
+
+            const select = document.getElementById('serviceSelect');
+
+            const price = select.value;
+
+            document.getElementById('totalPrice').innerText = 'R' + price + '.00';
+
+        }
+
+
+
+        function mockLogin() {
+
+            document.getElementById('auth-ui').classList.add('hidden');
+
+            document.getElementById('welcome-ui').classList.remove('hidden');
+
+        }
+
+
+
+        function handleBooking(e) {
+
+            e.preventDefault();
+
+            alert(&quot;Payment Processed Successfully via Secure Gateway. Your Glow &amp; Grace appointment is confirmed!&quot;);
+
+            location.reload();
+
+        }
+
+    &lt;/script&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;&lt;!DOCTYPE html&gt;
+
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+
+    &lt;title&gt;Glow &amp; Grace | Professional Salon Management&lt;/title&gt;
+
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+
+    &lt;link href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+
+    &lt;style&gt;
+
+        :root { --primary-grey: #374151; --light-grey: #f3f4f6; --accent-gold: #c5a059; }
+
+        body { background-color: var(--light-grey); font-family: 'Inter', sans-serif; }
+
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+
+        .staff-only { display: none; }
+
+        .step-hidden { display: none; }
+
+    &lt;/style&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+
+
+    &lt;nav class=&quot;bg-gray-900 text-white p-4 sticky top-0 z-50 shadow-xl border-b border-gray-700&quot;&gt;
+
+        &lt;div class=&quot;container mx-auto flex justify-between items-center&quot;&gt;
+
+            &lt;div class=&quot;flex items-center space-x-2&quot;&gt;
+
+                &lt;div class=&quot;bg-white p-1 rounded&quot;&gt;
+
+                    &lt;i class=&quot;fas fa-sparkles text-gray-900 text-xl&quot;&gt;&lt;/i&gt;
+
+                &lt;/div&gt;
+
+                &lt;h1 class=&quot;text-xl font-light tracking-[0.2em] uppercase&quot;&gt;Glow &lt;span class=&quot;font-bold text-gray-400&quot;&gt;&amp;&lt;/span&gt; Grace&lt;/h1&gt;
+
+            &lt;/div&gt;
+
+            
+
+            &lt;div class=&quot;hidden md:flex space-x-8 text-xs font-semibold tracking-widest uppercase&quot;&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('home')&quot; class=&quot;hover:text-gray-400&quot;&gt;Home&lt;/a&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('booking-portal')&quot; class=&quot;hover:text-gray-400&quot;&gt;Book Service&lt;/a&gt;
+
+                &lt;a href=&quot;#&quot; onclick=&quot;showSection('staff-login')&quot; class=&quot;bg-gray-800 px-3 py-1 rounded border border-gray-600&quot;&gt;Staff Access&lt;/a&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/nav&gt;
+
+
+
+    &lt;section id=&quot;home&quot; class=&quot;relative h-[60vh] flex items-center justify-center bg-gray-800 text-white overflow-hidden&quot;&gt;
+
+        &lt;div class=&quot;absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=1350&amp;q=80')] bg-cover bg-center&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;relative text-center px-4&quot;&gt;
+
+            &lt;h2 class=&quot;text-5xl md:text-7xl font-serif mb-4&quot;&gt;Elegance Defined.&lt;/h2&gt;
+
+            &lt;p class=&quot;text-lg tracking-widest uppercase text-gray-300 mb-8&quot;&gt;Premium Salon Management System&lt;/p&gt;
+
+            &lt;button onclick=&quot;showSection('booking-portal')&quot; class=&quot;bg-white text-gray-900 px-10 py-4 font-bold rounded-full hover:bg-gray-200 transition&quot;&gt;BOOK NOW&lt;/button&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;section id=&quot;booking-portal&quot; class=&quot;container mx-auto py-16 px-4 step-hidden&quot;&gt;
+
+        &lt;div class=&quot;max-w-5xl mx-auto grid md:grid-cols-3 gap-8&quot;&gt;
+
+            
+
+            &lt;div class=&quot;bg-white p-8 rounded-xl shadow-lg border border-gray-200&quot;&gt;
+
+                &lt;div id=&quot;auth-ui&quot;&gt;
+
+                    &lt;h3 class=&quot;text-xl font-bold text-gray-800 mb-6&quot;&gt;Client Login&lt;/h3&gt;
+
+                    &lt;div class=&quot;space-y-4&quot;&gt;
+
+                        &lt;input type=&quot;email&quot; placeholder=&quot;Email Address&quot; class=&quot;w-full p-3 bg-gray-50 border rounded outline-none text-sm&quot;&gt;
+
+                        &lt;input type=&quot;password&quot; placeholder=&quot;Password&quot; class=&quot;w-full p-3 bg-gray-50 border rounded outline-none text-sm&quot;&gt;
+
+                        &lt;button onclick=&quot;mockLogin()&quot; class=&quot;w-full bg-gray-900 text-white py-3 rounded font-bold&quot;&gt;Sign In&lt;/button&gt;
+
+                        &lt;div class=&quot;text-center py-2&quot;&gt;
+
+                            &lt;span class=&quot;text-xs text-gray-400 uppercase&quot;&gt;Or&lt;/span&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;button class=&quot;w-full border border-gray-900 text-gray-900 py-3 rounded font-bold hover:bg-gray-50&quot;&gt;Create Account&lt;/button&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+                &lt;div id=&quot;welcome-ui&quot; class=&quot;hidden&quot;&gt;
+
+                    &lt;div class=&quot;text-center&quot;&gt;
+
+                        &lt;div class=&quot;w-16 h-16 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center&quot;&gt;
+
+                            &lt;i class=&quot;fas fa-user text-gray-500&quot;&gt;&lt;/i&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;p class=&quot;text-sm text-gray-500&quot;&gt;Welcome back,&lt;/p&gt;
+
+                        &lt;h4 class=&quot;text-lg font-bold&quot;&gt;Valued Client&lt;/h4&gt;
+
+                        &lt;p class=&quot;text-xs text-blue-600 mt-2 font-bold cursor-pointer underline&quot;&gt;View Service History&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;md:col-span-2 bg-white p-8 rounded-xl shadow-lg border border-gray-200&quot;&gt;
+
+                &lt;h3 class=&quot;text-2xl font-serif mb-6 border-b pb-4&quot;&gt;New Appointment&lt;/h3&gt;
+
+                &lt;form onsubmit=&quot;handleBooking(event)&quot; class=&quot;space-y-6&quot;&gt;
+
+                    &lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+
+                        &lt;div class=&quot;col-span-2 md:col-span-1&quot;&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Service Category&lt;/label&gt;
+
+                            &lt;select id=&quot;serviceSelect&quot; class=&quot;w-full p-3 bg-gray-50 border rounded&quot; onchange=&quot;updatePrice()&quot;&gt;
+
+                                &lt;option value=&quot;0&quot;&gt;Select Service...&lt;/option&gt;
+
+                                &lt;optgroup label=&quot;Hair&quot;&gt;
+
+                                    &lt;option value=&quot;450&quot;&gt;Signature Cut &amp; Style (R450)&lt;/option&gt;
+
+                                    &lt;option value=&quot;1200&quot;&gt;Full Head Highlights (R1200)&lt;/option&gt;
+
+                                &lt;/optgroup&gt;
+
+                                &lt;optgroup label=&quot;Aesthetics&quot;&gt;
+
+                                    &lt;option value=&quot;600&quot;&gt;Glow Facial (R600)&lt;/option&gt;
+
+                                    &lt;option value=&quot;350&quot;&gt;Grace Manicure (R350)&lt;/option&gt;
+
+                                &lt;/optgroup&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;col-span-2 md:col-span-1&quot;&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Preferred Stylist&lt;/label&gt;
+
+                            &lt;select class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                                &lt;option&gt;Any Available Professional&lt;/option&gt;
+
+                                &lt;option&gt;Sarah (Senior Stylist)&lt;/option&gt;
+
+                                &lt;option&gt;Michael (Barber Expert)&lt;/option&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Date&lt;/label&gt;
+
+                            &lt;input type=&quot;date&quot; class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+
+                            &lt;label class=&quot;block text-xs font-black uppercase text-gray-400 mb-2&quot;&gt;Preferred Time&lt;/label&gt;
+
+                            &lt;select class=&quot;w-full p-3 bg-gray-50 border rounded&quot;&gt;
+
+                                &lt;option&gt;09:00 AM&lt;/option&gt;
+
+                                &lt;option&gt;11:30 AM&lt;/option&gt;
+
+                                &lt;option disabled&gt;02:00 PM (Reserved)&lt;/option&gt;
+
+                                &lt;option&gt;04:30 PM&lt;/option&gt;
+
+                            &lt;/select&gt;
+
+                        &lt;/div&gt;
+
+                    &lt;/div&gt;
+
+
+
+                    &lt;div class=&quot;bg-gray-50 p-6 rounded-lg border-2 border-dashed border-gray-200&quot;&gt;
+
+                        &lt;div class=&quot;flex justify-between items-center mb-4&quot;&gt;
+
+                            &lt;span class=&quot;font-bold&quot;&gt;Total Payable:&lt;/span&gt;
+
+                            &lt;span id=&quot;totalPrice&quot; class=&quot;text-2xl font-serif&quot;&gt;R0.00&lt;/span&gt;
+
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;flex space-x-4&quot;&gt;
+
+                            &lt;button type=&quot;submit&quot; class=&quot;flex-1 bg-gray-900 text-white py-4 rounded-lg font-bold shadow-lg&quot;&gt;PAY &amp; CONFIRM&lt;/button&gt;
+
+                        &lt;/div&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/form&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;section id=&quot;staff-dashboard&quot; class=&quot;container mx-auto py-12 px-4 step-hidden&quot;&gt;
+
+        &lt;div class=&quot;flex items-center space-x-4 mb-8&quot;&gt;
+
+            &lt;h2 class=&quot;text-3xl font-bold text-gray-800&quot;&gt;G&amp;G Command Center&lt;/h2&gt;
+
+            &lt;span class=&quot;bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold&quot;&gt;System Online&lt;/span&gt;
+
+        &lt;/div&gt;
+
+
+
+        &lt;div class=&quot;grid lg:grid-cols-4 gap-6&quot;&gt;
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow border-l-4 border-gray-900&quot;&gt;
+
+                &lt;p class=&quot;text-xs font-bold text-gray-400 uppercase mb-2&quot;&gt;Daily Revenue&lt;/p&gt;
+
+                &lt;h4 class=&quot;text-3xl font-serif&quot;&gt;R8,420.00&lt;/h4&gt;
+
+                &lt;p class=&quot;text-[10px] text-green-600 mt-2&quot;&gt;&lt;i class=&quot;fas fa-arrow-up&quot;&gt;&lt;/i&gt; 12% vs Yesterday&lt;/p&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow col-span-2&quot;&gt;
+
+                &lt;h4 class=&quot;font-bold text-sm border-b pb-2 mb-4&quot;&gt;INVENTORY ALERT SYSTEM&lt;/h4&gt;
+
+                &lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+
+                    &lt;div class=&quot;p-3 bg-red-50 border border-red-100 rounded&quot;&gt;
+
+                        &lt;p class=&quot;text-xs font-bold&quot;&gt;Organic Shampoo&lt;/p&gt;
+
+                        &lt;p class=&quot;text-lg text-red-600&quot;&gt;3 Left&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                    &lt;div class=&quot;p-3 bg-gray-50 border border-gray-100 rounded&quot;&gt;
+
+                        &lt;p class=&quot;text-xs font-bold&quot;&gt;Setting Spray&lt;/p&gt;
+
+                        &lt;p class=&quot;text-lg&quot;&gt;24 Left&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+
+
+            &lt;div class=&quot;bg-white p-6 rounded-xl shadow&quot;&gt;
+
+                &lt;h4 class=&quot;font-bold text-sm mb-4&quot;&gt;Top Performer&lt;/h4&gt;
+
+                &lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+
+                    &lt;div class=&quot;w-10 h-10 bg-gray-800 rounded text-white flex items-center justify-center font-bold&quot;&gt;S&lt;/div&gt;
+
+                    &lt;div&gt;
+
+                        &lt;p class=&quot;text-sm font-bold&quot;&gt;Sarah Jenkins&lt;/p&gt;
+
+                        &lt;p class=&quot;text-xs text-gray-500&quot;&gt;R3,400 Generated&lt;/p&gt;
+
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/section&gt;
+
+
+
+    &lt;footer class=&quot;bg-gray-900 text-gray-500 py-12 mt-20 border-t border-gray-800&quot;&gt;
+
+        &lt;div class=&quot;container mx-auto px-4 text-center&quot;&gt;
+
+            &lt;h3 class=&quot;text-white font-serif text-2xl mb-4&quot;&gt;Glow &amp; Grace&lt;/h3&gt;
+
+            &lt;p class=&quot;text-sm max-w-md mx-auto mb-8&quot;&gt;Professional Salon Management System. Integrated Inventory, Payments, and Scheduling.&lt;/p&gt;
+
+            &lt;div class=&quot;flex justify-center space-x-6 mb-8 text-white&quot;&gt;
+
+                &lt;i class=&quot;fab fa-instagram cursor-pointer&quot;&gt;&lt;/i&gt;
+
+                &lt;i class=&quot;fab fa-facebook cursor-pointer&quot;&gt;&lt;/i&gt;
+
+                &lt;i class=&quot;fab fa-whatsapp cursor-pointer&quot;&gt;&lt;/i&gt;
+
+            &lt;/div&gt;
+
+            &lt;p class=&quot;text-[10px] uppercase tracking-widest&quot;&gt;© 2026 G&amp;G Salon Group | SDLC Design Compliant&lt;/p&gt;
+
+        &lt;/div&gt;
+
+    &lt;/footer&gt;
+
+
+
+    &lt;script&gt;
+
+        // NAVIGATION LOGIC
+
+        function showSection(sectionId) {
+
+            // Hide all sections
+
+            document.getElementById('home').classList.add('step-hidden');
+
+            document.getElementById('booking-portal').classList.add('step-hidden');
+
+            document.getElementById('staff-dashboard').classList.add('step-hidden');
+
+
+
+            if(sectionId === 'staff-login') {
+
+                const pin = prompt(&quot;Please enter STAFF SECURITY CODE:&quot;);
+
+                if(pin === &quot;0000&quot;) { // Security Mock
+
+                    document.getElementById('staff-dashboard').classList.remove('step-hidden');
+
+                } else {
+
+                    alert(&quot;Unauthorized Access Attempt Recorded.&quot;);
+
+                    document.getElementById('home').classList.remove('step-hidden');
+
+                }
+
+            } else {
+
+                document.getElementById(sectionId).classList.remove('step-hidden');
+
+            }
+
+        }
+
+
+
+        // BOOKING LOGIC
+
+        function updatePrice() {
+
+            const select = document.getElementById('serviceSelect');
+
+            const price = select.value;
+
+            document.getElementById('totalPrice').innerText = 'R' + price + '.00';
+
+        }
+
+
+
+        function mockLogin() {
+
+            document.getElementById('auth-ui').classList.add('hidden');
+
+            document.getElementById('welcome-ui').classList.remove('hidden');
+
+        }
+
+
+
+        function handleBooking(e) {
+
+            e.preventDefault();
+
+            alert(&quot;Payment Processed Successfully via Secure Gateway. Your Glow &amp; Grace appointment is confirmed!&quot;);
+
+            location.reload();
+
+        }
+
+    &lt;/script&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;</pre>
+</body>
+</html>
